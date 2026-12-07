@@ -1,0 +1,13 @@
+torch>=2.1
+numpy>=1.23
+matplotlib>=3.6
+
+# Optional: LPIPS and DISTS metrics in evaluate.py
+piq>=0.8
+
+# Optional: TFNO, UNO and SFNO baselines
+neuraloperator>=2.0
+torch-harmonics>=0.7,<0.9
+
+# Tests
+pytest>=7

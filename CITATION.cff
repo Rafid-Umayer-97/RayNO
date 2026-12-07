@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "RayNO: Physics-Unrolled Neural Operator for Accelerating High-Fidelity Wireless Ray Tracing"
+authors:
+  - family-names: Murshed
+    given-names: Rafid Umayer
+  - family-names: Rahman
+    given-names: Saif Ur
+  - family-names: Tang
+    given-names: Mingyue
+  - family-names: Soltanaghai
+    given-names: Elahe
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "Physics-Unrolled Neural Operator for Accelerating High-Fidelity Wireless Ray Tracing"
+  authors:
+    - family-names: Murshed
+      given-names: Rafid Umayer
+    - family-names: Rahman
+      given-names: Saif Ur
+    - family-names: Tang
+      given-names: Mingyue
+    - family-names: Soltanaghai
+      given-names: Elahe
+  collection-title: "Advances in Neural Information Processing Systems (NeurIPS)"
+  year: 2026
+  url: "https://arxiv.org/abs/2608.18495"
